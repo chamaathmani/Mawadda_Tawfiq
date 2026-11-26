@@ -107,6 +107,6 @@ else:
 # تذييل الصفحة
 st.markdown("---")
 st.markdown(
-    "<p style='text-align: center; color: gray;'>منصة مودة والتوفيق © 2026 | مذكرة الماستر في الشريعة والقانون - جامعة الوادي</p>", 
+    "<p style='text-align: center; color: gray;'>منصة مودة والتوفيق © 2026 | مشروع مبتكر - حاضنة الأعمال جامعة الوادي</p>", 
     unsafe_allow_html=True
 )
